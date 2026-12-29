@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+.next/
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+!backend/.env.example
+
+# Databases, Logs & Scan Outputs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+nuclei_targets.txt
+
+# Third-party scanner binaries (install separately)
+*.exe
+*.dll
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
